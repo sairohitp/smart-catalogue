@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/smart-catalogue",
+  "branch": "main",
+  "title": "Smart Catalogue",
+  "description": "Identify an electronic product from a photo with OpenCV and scrape its brand, model and specifications with Scrapy.",
+  "accent": "#c2255c",
+  "app": null
+}
